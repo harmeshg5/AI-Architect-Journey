@@ -1,0 +1,48 @@
+
+
+
+Python:-
+
+python --version
+python -m pip --version
+where.exe python
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+python -m pip install jupyter
+
+
+
+-------------------------------------------------------------------------------------------
+.Net Core:
+
+dotnet --info
+dotnet --list-sdks
+
+mkdir AIJourney
+cd AIJourney
+
+dotnet new webapi -n Day01Api
+cd Day01Api
+
+dotnet run
+
+-------------------------------------------------------------------------------------------
+Docker:
+docker --version
+docker compose version
+
+
+-------------------------------------------------------------------------------------------
+git:
+
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+
+git config --list
+
+
+
+
+
+
+

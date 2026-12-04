@@ -1,0 +1,16 @@
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.exe
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.deps.json
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.runtimeconfig.json
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.runtimeconfig.dev.json
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.dll
+F:\AI Journey\AIArchitectJourney\Day01Classification\bin\Debug\net11.0\Day01Classification.pdb
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.GeneratedMSBuildEditorConfig.editorconfig
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.AssemblyInfoInputs.cache
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.AssemblyInfo.cs
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.csproj.CoreCompileInputs.cache
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.dll
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\refint\Day01Classification.dll
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.pdb
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Classification.genruntimeconfig.cache
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\ref\Day01Classification.dll
+F:\AI Journey\AIArchitectJourney\Day01Classification\obj\Debug\net11.0\Day01Cla.159F7D4C.Up2Date

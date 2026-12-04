@@ -1,0 +1,74 @@
+Project 1 — AI Chat Application
+Foundation
+ASP.NET Core · C# · LLM · Streaming · React or Angular
+
+Project 2 — Enterprise RAG
+AI Engineering
+Documents · Embeddings · Vector Search · Retrieval · Citations · Security
+
+Project 3 — Business AI Agent
+Agent Engineering
+Tools · APIs · SQL · Workflow · Human approval · Logging
+
+Project 4 — Enterprise AI Knowledge Assistant
+Capstone
+Angular/React · ASP.NET Core · SQL Server · Azure AI · RAG · RBAC · Docker · Monitoring
+
+Project 5 — AWS GenAI Application
+AWS Cloud
+Bedrock · S3 · Knowledge Base · IAM · Lambda · API integration
+
+
+Project progression
+   Project							Approx. schedule				Portfolio evidence
+1. AI Chat							Days 35–42						Working AI API, streaming, chat
+2. RAG Document Intelligence		Days 85–95						Ingestion, retrieval, citations
+3. Business Agent					Days 105–112					Tool execution and approvals
+4. Enterprise Knowledge Assistant	Days 113–145, 					alongside cloud learning	Full enterprise architecture
+5. AWS GenAI						Days 126–135					AWS implementation
+
+
+Certification plan
+Stage					Credential								Cost					Recommendation
+Foundation				Microsoft Learn training				Free					Start immediately
+Foundation				Microsoft Applied Skills				Usually free			Earn after practical modules
+AWS foundation			AWS AI Practitioner						$100 USD				Optional
+Azure specialization	Current AI Apps and Agents credential	Verify current fee		Strong target
+AWS specialization		ML Engineer Associate					Paid					Consider after AWS project
+
+
+Course progress
+AI Architect Journey
+Not started
+
+0 / 150 days
+
+
+0 of 600 planned learning hours completed
+Phase	Status
+1. AI Fundamentals	Not Started
+2. Python	Not Started
+3. LLM Engineering	Not Started
+4. .NET AI	Not Started
+5. Vector Databases	Not Started
+6. RAG	Not Started
+7. Agents	Not Started
+8. Azure AI	Not Started
+9. AWS AI	Not Started
+10. Production AI	Not Started
+11. Architecture	Not Started
+
+
+
+Every GitHub project will contain:
+README.md
+docs/
+    architecture.md
+    requirements.md
+    security.md
+    deployment.md
+    decisions/
+src/
+tests/
+docker/
+infra/

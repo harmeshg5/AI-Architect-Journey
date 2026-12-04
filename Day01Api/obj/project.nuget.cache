@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Vq5hB+CihAg=",
+  "success": true,
+  "projectFilePath": "F:\\AI Journey\\Day01Api\\Day01Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Harmesh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\Harmesh\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

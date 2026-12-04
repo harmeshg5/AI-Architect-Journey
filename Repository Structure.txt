@@ -1,0 +1,23 @@
+dotnet-ai-architect-journey/
+│
+├── 00-learning-notes/
+├── 01-ai-fundamentals/
+├── 02-python-for-ai/
+├── 03-llm-engineering/
+├── 04-dotnet-ai/
+├── 05-vector-databases/
+├── 06-rag/
+├── 07-ai-agents/
+├── 08-azure-ai/
+├── 09-aws-ai/
+├── 10-production-ai/
+├── 11-architecture/
+│
+├── projects/
+│   ├── project-01-ai-chat/
+│   ├── project-02-enterprise-rag/
+│   ├── project-03-business-agent/
+│   ├── project-04-enterprise-knowledge-assistant/
+│   └── project-05-aws-genai/
+│
+└── README.md
