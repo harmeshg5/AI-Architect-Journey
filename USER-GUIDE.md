@@ -47,7 +47,7 @@ The program:
 4. Tests the model on unseen examples.
 5. Predicts the category of new messages.
 
-It contains 36 training examples and currently reports 77.78% accuracy.
+It contains 36 training examples and its latest run reported 66.67% accuracy on a small test split. A separate set of six unseen messages was also tested, and all six were assigned to their intended categories in the latest run.
 
 Accuracy means that 77.78% of the test messages were classified correctly. It is useful, but it does not tell the whole story, so later exercises will also examine category-level precision, recall, and data quality.
 
@@ -83,7 +83,7 @@ In PowerShell, run:
 ".\AI-Python-Lab\.venv\Scripts\python.exe" ".\AI-Python-Lab\Day02_MachineLearning\customer_classifier.py"
 ```
 
-The output shows the training data, category counts, model accuracy, detailed category results, and predictions for four new messages.
+The output shows the training data, category counts, model accuracy, detailed category results, and predictions for six new messages.
 
 ## Run the Starter Web API
 

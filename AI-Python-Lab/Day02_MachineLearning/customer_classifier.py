@@ -37,15 +37,15 @@ data = {
         "I am locked out of my account",
         "The sign-in page keeps rejecting my credentials",
         "I cannot verify my identity to log in",
-        "My debit card payment was not accepted",
-        "The checkout says my payment was declined",
-        "I need help completing an online payment",
-        "I have been waiting for my parcel",
-        "Please track my missing delivery",
-        "The delivery status has not changed",
-        "I would like to cancel this item and get my money back",
-        "The product is defective and I need a refund",
-        "Please reverse the charge for my returned item"
+        "An unfamiliar charge appeared on my bank statement",
+        "Checkout freezes after I select a payment method",
+        "Can I split the cost between two cards?",
+        "The tracking page says my parcel was delivered, but I cannot find it",
+        "Could you leave my next order with the building concierge?",
+        "Can I update the delivery address after the order has shipped?",
+        "How long until the money returns after I cancel an order?",
+        "The replacement is unsuitable; please reimburse me",
+        "Please refund the delivery fee because my order arrived late"
     ],
     "category": [
         "Account Access",
@@ -145,10 +145,12 @@ print(classification_report(
 
 # 7. Predict categories for new customer messages.
 new_messages = [
-    "I cannot access my account",
-    "My payment was unsuccessful",
-    "My package is late",
-    "I need my money back"
+    "I cannot sign into my profile",
+    "The bank rejected my payment",
+    "My courier has not arrived",
+    "I want to get my money returned",
+    "My account is locked",
+    "I was billed for the same order twice"
 ]
 
 new_vectors = vectorizer.transform(new_messages)

@@ -9,12 +9,12 @@ For a portable learning checkpoint and instructions for continuing with another 
 | Area | Status | Evidence |
 |---|---|---|
 | Day 1 - AI Fundamentals | Completed | Concepts reviewed and practical terminology understood |
-| Day 2 - Machine Learning Fundamentals | In progress | [Customer classifier](AI-Python-Lab/Day02_MachineLearning/customer_classifier.py) |
+| Day 2 - Machine Learning Fundamentals | In progress | [Customer classifier](AI-Python-Lab/Day02_MachineLearning/customer_classifier.py); training data and six unseen-message predictions verified |
 | Python Lab | Ready | Virtual environment and learning exercises |
 | C# Classification Lab | Ready | [Rule-based classification sample](AIArchitectJourney/Day01Classification/Program.cs) |
 | ASP.NET Core API | Ready | [Starter Web API](Day01Api/Program.cs) |
 
-The Python classifier now has 36 training messages: 9 examples for each of Account Access, Payment, Delivery, and Refund. Its latest test run reported 77.78% accuracy.
+The Python classifier now has 36 training messages: 9 examples for each of Account Access, Payment, Delivery, and Refund. Its latest test run reported 66.67% accuracy on the small test split; see [LEARNING-CONTEXT.md](LEARNING-CONTEXT.md) for the current exercise checkpoint.
 
 ## Workspace Structure
 

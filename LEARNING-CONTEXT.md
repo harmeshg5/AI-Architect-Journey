@@ -48,9 +48,11 @@ Topics being studied:
 - The enterprise machine-learning workflow
 - Differences between an ML model and a conventional C# service
 
-**Current exercise checkpoint: Exercise 1, adding training data, is complete.**
+**Current exercise checkpoint: Exercises 1 and 2 are complete.**
 
-The Python customer-message classifier has 36 examples, with 9 examples in each category: Account Access, Payment, Delivery, and Refund. Twelve examples were added for Exercise 1 (three per category). The most recent run completed successfully and reported **77.78% accuracy** on its test split. Treat this as the result of that particular run and small dataset, not a general guarantee of model quality.
+The Python customer-message classifier has 36 examples, with 9 examples in each category: Account Access, Payment, Delivery, and Refund. Twelve varied examples were added for Exercise 1 (three per category). The most recent run completed successfully and reported **66.67% accuracy** on its test split. Treat this as the result of that particular run and small dataset, not a general guarantee of model quality.
+
+For Exercise 2, the classifier was run against six unseen messages. It predicted Account Access for both sign-in/profile messages, Payment for the bank-rejected payment and duplicate billing messages, Delivery for the courier message, and Refund for the returned-money message. All six predictions matched their intended categories.
 
 Relevant files:
 
