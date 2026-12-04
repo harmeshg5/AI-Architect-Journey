@@ -9,6 +9,7 @@ where.exe python
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 python -m pip install jupyter
+python -m pip install numpy pandas scikit-learn matplotlib
 
 
 
@@ -35,12 +36,17 @@ docker compose version
 -------------------------------------------------------------------------------------------
 git:
 
+
 git config --global user.name "Your Name"
 git config --global user.email "your-email@example.com"
 
 git config --list
-
-
+git init
+git status
+git add .
+git commit -m "a new message"
+git remote add origin https://github.com/harmeshg5/AI-Architect-Journey.git
+git pull origin main --allow-unrelated-histories
 
 
 
