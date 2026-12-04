@@ -2,6 +2,8 @@
 
 A 150-day hands-on learning workspace for building AI and ML applications with Python, C#, ASP.NET Core, Azure, AWS, and enterprise architecture patterns.
 
+For a portable learning checkpoint and instructions for continuing with another AI tool, see [LEARNING-CONTEXT.md](LEARNING-CONTEXT.md). For beginner-friendly setup and run instructions, see [USER-GUIDE.md](USER-GUIDE.md).
+
 ## Current Progress
 
 | Area | Status | Evidence |
@@ -43,6 +45,7 @@ AI Journey/
 │   └── project-05-aws-genai/
 ├── README.md
 ├── USER-GUIDE.md
+├── LEARNING-CONTEXT.md
 ├── Projects.txt
 ├── Repository Structure.txt
 └── All Usefull Commands.txt

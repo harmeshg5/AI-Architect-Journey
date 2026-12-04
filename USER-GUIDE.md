@@ -2,6 +2,8 @@
 
 This guide explains the project without assuming technical experience.
 
+To continue after a break or with a different AI assistant, start with [LEARNING-CONTEXT.md](LEARNING-CONTEXT.md). It records the learning goal, strategy, roadmap, current checkpoint, and a reusable prompt.
+
 ## What Are We Building?
 
 This workspace is a personal learning program for creating practical AI applications. It combines:
