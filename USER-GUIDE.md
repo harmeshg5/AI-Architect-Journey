@@ -30,6 +30,8 @@ The goal was to understand the difference between traditional programming and AI
 
 ### Day 2: Machine Learning Fundamentals
 
+**Status: Completed.**
+
 The project now includes a customer-message classifier.
 
 It learns examples for four types of requests:
@@ -49,7 +51,20 @@ The program:
 
 It contains 36 training examples and its latest run reported 66.67% accuracy on a small test split. A separate set of six unseen messages was also tested, and all six were assigned to their intended categories in the latest run.
 
-Accuracy means that 77.78% of the test messages were classified correctly. It is useful, but it does not tell the whole story, so later exercises will also examine category-level precision, recall, and data quality.
+Accuracy means that 66.67% of the test messages were classified correctly in the latest run. It is useful, but it does not tell the whole story, so later exercises will also examine category-level precision, recall, and data quality.
+
+## Next Lesson: Day 3
+
+**Status: Planned - not started yet.**
+
+The next topic is Python essentials for AI and data handling:
+
+- NumPy arrays
+- Pandas DataFrames
+- Data cleaning
+- Basic data analysis
+
+These skills prepare for more advanced machine learning, deep learning, and generative AI work.
 
 ## Main Folders
 

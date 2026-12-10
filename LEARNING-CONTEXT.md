@@ -36,7 +36,7 @@ Topics covered:
 
 ### Day 2 - Machine Learning Fundamentals
 
-**Status: In progress**
+**Status: Completed**
 
 Topics being studied:
 
@@ -60,7 +60,20 @@ Relevant files:
 - [C# rule-based classifier](AIArchitectJourney/Day01Classification/Program.cs)
 - [ASP.NET Core starter API](Day01Api/Program.cs)
 
-**Next step:** Continue with the next Day 2 practical exercise the learner provides. Do not assume an exercise has been completed unless the learner confirms it or it is verified in the project.
+### Day 3 - Python Essentials for AI and Data Handling
+
+**Status: Planned - learner expects to start next**
+
+Planned topics:
+
+- NumPy and arrays
+- Pandas and DataFrames
+- Data cleaning
+- Basic data analysis
+
+The purpose is to build Python foundations for later machine learning, deep learning, and generative AI work. Do not mark Day 3 started or completed until the learner begins and confirms progress.
+
+**Next step:** Start Day 3 with the learner. Explain concepts in sequence and provide practical exercises using NumPy and Pandas.
 
 ## Roadmap
 

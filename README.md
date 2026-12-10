@@ -9,7 +9,8 @@ For a portable learning checkpoint and instructions for continuing with another 
 | Area | Status | Evidence |
 |---|---|---|
 | Day 1 - AI Fundamentals | Completed | Concepts reviewed and practical terminology understood |
-| Day 2 - Machine Learning Fundamentals | In progress | [Customer classifier](AI-Python-Lab/Day02_MachineLearning/customer_classifier.py); training data and six unseen-message predictions verified |
+| Day 2 - Machine Learning Fundamentals | Completed | [Customer classifier](AI-Python-Lab/Day02_MachineLearning/customer_classifier.py); training data and six unseen-message predictions verified |
+| Day 3 - Python Essentials for AI and Data Handling | Planned | NumPy, Pandas, arrays, DataFrames, data cleaning, and basic analysis |
 | Python Lab | Ready | Virtual environment and learning exercises |
 | C# Classification Lab | Ready | [Rule-based classification sample](AIArchitectJourney/Day01Classification/Program.cs) |
 | ASP.NET Core API | Ready | [Starter Web API](Day01Api/Program.cs) |

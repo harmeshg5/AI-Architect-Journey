@@ -1,23 +1,371 @@
-dotnet-ai-architect-journey/
-│
-├── 00-learning-notes/
-├── 01-ai-fundamentals/
-├── 02-python-for-ai/
-├── 03-llm-engineering/
-├── 04-dotnet-ai/
-├── 05-vector-databases/
-├── 06-rag/
-├── 07-ai-agents/
-├── 08-azure-ai/
-├── 09-aws-ai/
-├── 10-production-ai/
-├── 11-architecture/
-│
-├── projects/
-│   ├── project-01-ai-chat/
-│   ├── project-02-enterprise-rag/
-│   ├── project-03-business-agent/
-│   ├── project-04-enterprise-knowledge-assistant/
-│   └── project-05-aws-genai/
-│
-└── README.md
+PS C:\Users\Harmesh\IdeaProjects\Java_Basic> tree
+Folder PATH listing
+Volume serial number is 1C3A-6F48
+C:.
+├───.github
+│   └───modernize
+│       ├───.runtime
+│       │   └───agent-hooks
+│       └───java-upgrade
+│           └───hooks
+│               └───scripts
+├───.idea
+│   ├───dataSources
+│   │   └───83d3b7d3-e6d7-4bb8-840c-4202cf835e62
+│   │       └───storage_v2
+│   │           └───_src_
+│   │               └───schema
+│   └───inspectionProfiles
+├───.vscode
+├───Day-10-JPA-Hibernate
+├───Day-11-Frontend
+│   └───js
+├───Day-13-Employee-React-App
+│   ├───dist
+│   │   └───assets
+│   ├───node_modules
+│   │   ├───.bin
+│   │   ├───.vite
+│   │   │   └───deps
+│   │   ├───.vite-temp
+│   │   ├───@babel
+│   │   │   ├───code-frame
+│   │   │   │   └───lib
+│   │   │   ├───compat-data
+│   │   │   │   └───data
+│   │   │   ├───core
+│   │   │   │   ├───lib
+│   │   │   │   │   ├───config
+│   │   │   │   │   │   ├───files
+│   │   │   │   │   │   ├───helpers
+│   │   │   │   │   │   └───validation
+│   │   │   │   │   ├───errors
+│   │   │   │   │   ├───gensync-utils
+│   │   │   │   │   ├───parser
+│   │   │   │   │   │   └───util
+│   │   │   │   │   ├───tools
+│   │   │   │   │   ├───transformation
+│   │   │   │   │   │   ├───file
+│   │   │   │   │   │   └───util
+│   │   │   │   │   └───vendor
+│   │   │   │   └───src
+│   │   │   │       ├───config
+│   │   │   │       │   └───files
+│   │   │   │       └───transformation
+│   │   │   ├───generator
+│   │   │   │   └───lib
+│   │   │   │       ├───generators
+│   │   │   │       └───node
+│   │   │   ├───helper-compilation-targets
+│   │   │   │   └───lib
+│   │   │   ├───helper-globals
+│   │   │   │   └───data
+│   │   │   ├───helper-module-imports
+│   │   │   │   └───lib
+│   │   │   ├───helper-module-transforms
+│   │   │   │   └───lib
+│   │   │   ├───helper-plugin-utils
+│   │   │   │   └───lib
+│   │   │   ├───helper-string-parser
+│   │   │   │   └───lib
+│   │   │   ├───helper-validator-identifier
+│   │   │   │   └───lib
+│   │   │   ├───helper-validator-option
+│   │   │   │   └───lib
+│   │   │   ├───helpers
+│   │   │   │   └───lib
+│   │   │   │       └───helpers
+│   │   │   ├───parser
+│   │   │   │   ├───bin
+│   │   │   │   ├───lib
+│   │   │   │   └───typings
+│   │   │   ├───plugin-transform-react-jsx-self
+│   │   │   │   └───lib
+│   │   │   ├───plugin-transform-react-jsx-source
+│   │   │   │   └───lib
+│   │   │   ├───template
+│   │   │   │   └───lib
+│   │   │   ├───traverse
+│   │   │   │   └───lib
+│   │   │   │       ├───path
+│   │   │   │       │   ├───inference
+│   │   │   │       │   └───lib
+│   │   │   │       └───scope
+│   │   │   │           └───lib
+│   │   │   └───types
+│   │   │       └───lib
+│   │   │           ├───asserts
+│   │   │           │   └───generated
+│   │   │           ├───ast-types
+│   │   │           │   └───generated
+│   │   │           ├───builders
+│   │   │           │   ├───flow
+│   │   │           │   ├───generated
+│   │   │           │   ├───react
+│   │   │           │   └───typescript
+│   │   │           ├───clone
+│   │   │           ├───comments
+│   │   │           ├───constants
+│   │   │           │   └───generated
+│   │   │           ├───converters
+│   │   │           ├───definitions
+│   │   │           ├───modifications
+│   │   │           │   ├───flow
+│   │   │           │   └───typescript
+│   │   │           ├───retrievers
+│   │   │           ├───traverse
+│   │   │           ├───utils
+│   │   │           │   └───react
+│   │   │           └───validators
+│   │   │               ├───generated
+│   │   │               └───react
+│   │   ├───@esbuild
+│   │   │   └───win32-x64
+│   │   ├───@jridgewell
+│   │   │   ├───gen-mapping
+│   │   │   │   ├───dist
+│   │   │   │   │   └───types
+│   │   │   │   ├───src
+│   │   │   │   └───types
+│   │   │   ├───remapping
+│   │   │   │   ├───dist
+│   │   │   │   ├───src
+│   │   │   │   └───types
+│   │   │   ├───resolve-uri
+│   │   │   │   └───dist
+│   │   │   │       └───types
+│   │   │   ├───sourcemap-codec
+│   │   │   │   ├───dist
+│   │   │   │   ├───src
+│   │   │   │   └───types
+│   │   │   └───trace-mapping
+│   │   │       ├───dist
+│   │   │       ├───src
+│   │   │       └───types
+│   │   ├───@remix-run
+│   │   ├───@rolldown
+│   │   │   └───pluginutils
+│   │   │       └───dist
+│   │   ├───@rollup
+│   │   │   ├───rollup-win32-x64-gnu
+│   │   │   └───rollup-win32-x64-msvc
+│   │   ├───@types
+│   │   │   ├───babel__core
+│   │   │   ├───babel__generator
+│   │   │   ├───babel__template
+│   │   │   ├───babel__traverse
+│   │   │   └───estree
+│   │   ├───@vitejs
+│   │   │   └───plugin-react
+│   │   │       └───dist
+│   │   ├───baseline-browser-mapping
+│   │   │   └───dist
+│   │   ├───browserslist
+│   │   ├───caniuse-lite
+│   │   │   ├───data
+│   │   │   │   ├───features
+│   │   │   │   └───regions
+│   │   │   └───dist
+│   │   │       ├───lib
+│   │   │       └───unpacker
+│   │   ├───convert-source-map
+│   │   ├───cookie
+│   │   │   └───dist
+│   │   ├───debug
+│   │   │   └───src
+│   │   ├───electron-to-chromium
+│   │   ├───esbuild
+│   │   │   ├───bin
+│   │   │   └───lib
+│   │   ├───escalade
+│   │   │   ├───dist
+│   │   │   └───sync
+│   │   ├───fdir
+│   │   │   └───dist
+│   │   ├───gensync
+│   │   │   └───test
+│   │   ├───js-tokens
+│   │   ├───jsesc
+│   │   │   ├───bin
+│   │   │   └───man
+│   │   ├───json5
+│   │   │   ├───dist
+│   │   │   └───lib
+│   │   ├───loose-envify
+│   │   ├───lru-cache
+│   │   ├───ms
+│   │   ├───nanoid
+│   │   │   ├───async
+│   │   │   ├───bin
+│   │   │   ├───non-secure
+│   │   │   └───url-alphabet
+│   │   ├───node-releases
+│   │   │   └───data
+│   │   │       ├───processed
+│   │   │       └───release-schedule
+│   │   ├───picocolors
+│   │   ├───picomatch
+│   │   │   └───lib
+│   │   ├───postcss
+│   │   │   └───lib
+│   │   ├───react
+│   │   │   ├───cjs
+│   │   │   └───umd
+│   │   ├───react-dom
+│   │   │   ├───cjs
+│   │   │   └───umd
+│   │   ├───react-refresh
+│   │   │   └───cjs
+│   │   ├───react-router
+│   │   │   ├───dist
+│   │   │   │   ├───development
+│   │   │   │   │   └───lib
+│   │   │   │   │       └───types
+│   │   │   │   └───production
+│   │   │   │       └───lib
+│   │   │   │           └───types
+│   │   │   └───docs
+│   │   │       ├───explanation
+│   │   │       ├───how-to
+│   │   │       ├───start
+│   │   │       │   ├───data
+│   │   │       │   ├───declarative
+│   │   │       │   └───framework
+│   │   │       └───upgrading
+│   │   ├───react-router-dom
+│   │   │   └───dist
+│   │   ├───rollup
+│   │   │   └───dist
+│   │   │       ├───bin
+│   │   │       ├───es
+│   │   │       │   └───shared
+│   │   │       └───shared
+│   │   ├───scheduler
+│   │   │   ├───cjs
+│   │   │   └───umd
+│   │   ├───semver
+│   │   │   └───bin
+│   │   ├───set-cookie-parser
+│   │   │   └───lib
+│   │   ├───source-map-js
+│   │   │   └───lib
+│   │   ├───tinyglobby
+│   │   │   └───dist
+│   │   ├───update-browserslist-db
+│   │   ├───vite
+│   │   │   ├───bin
+│   │   │   ├───dist
+│   │   │   │   ├───client
+│   │   │   │   ├───node
+│   │   │   │   │   └───chunks
+│   │   │   │   └───node-cjs
+│   │   │   ├───misc
+│   │   │   └───types
+│   │   │       └───internal
+│   │   └───yallist
+│   └───src
+│       ├───components
+│       ├───pages
+│       └───services
+├───Day-14-employee-management-SpringBoot
+│   ├───.mvn
+│   │   └───wrapper
+│   ├───src
+│   │   ├───main
+│   │   │   ├───controller
+│   │   │   ├───entity
+│   │   │   ├───java
+│   │   │   │   └───com
+│   │   │   │       └───example
+│   │   │   │           └───employee
+│   │   │   │               ├───controller
+│   │   │   │               ├───entity
+│   │   │   │               ├───repository
+│   │   │   │               └───service
+│   │   │   ├───repository
+│   │   │   ├───resources
+│   │   │   │   ├───static
+│   │   │   │   └───templates
+│   │   │   └───service
+│   │   └───test
+│   │       └───java
+│   │           └───com
+│   │               └───example
+│   │                   └───employee
+│   └───target
+│       ├───classes
+│       │   └───com
+│       │       └───example
+│       │           └───employee
+│       │               ├───controller
+│       │               ├───entity
+│       │               ├───repository
+│       │               └───service
+│       ├───generated-sources
+│       │   └───annotations
+│       ├───generated-test-sources
+│       │   └───test-annotations
+│       ├───maven-archiver
+│       ├───maven-status
+│       │   └───maven-compiler-plugin
+│       │       ├───compile
+│       │       │   └───default-compile
+│       │       └───testCompile
+│       │           └───default-testCompile
+│       ├───surefire-reports
+│       └───test-classes
+│           └───com
+│               └───example
+│                   └───employee
+├───Day5_Task
+├───dsa
+├───JDBC
+├───node_modules
+│   ├───cookie
+│   │   └───dist
+│   ├───react
+│   │   └───cjs
+│   ├───react-dom
+│   │   └───cjs
+│   ├───react-router
+│   │   ├───dist
+│   │   │   ├───development
+│   │   │   │   └───lib
+│   │   │   │       └───types
+│   │   │   └───production
+│   │   │       └───lib
+│   │   │           └───types
+│   │   └───docs
+│   │       ├───explanation
+│   │       ├───how-to
+│   │       ├───start
+│   │       │   ├───data
+│   │       │   ├───declarative
+│   │       │   └───framework
+│   │       └───upgrading
+│   ├───react-router-dom
+│   │   └───dist
+│   ├───scheduler
+│   │   └───cjs
+│   └───set-cookie-parser
+│       └───lib
+├───out
+│   ├───com
+│   └───Day5_Task
+├───src
+│   └───main
+│       └───java
+│           └───com
+│               └───learning
+│                   └───employee
+│                       └───util
+└───target
+    ├───classes
+    │   └───com
+    │       └───learning
+    │           └───employee
+    │               └───util
+    ├───generated-sources
+    │   └───annotations
+    └───test-classes
+PS C:\Users\Harmesh\IdeaProjects\Java_Basic> 
